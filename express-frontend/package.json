@@ -1,0 +1,13 @@
+{
+"name": "express-frontend",
+"version": "1.0.0",
+"description": "Static frontend served by Express and proxying /api to Flask",
+"main": "server.js",
+"scripts": {
+"start": "node server.js"
+},
+"dependencies": {
+"express": "^4.18.2",
+"http-proxy-middleware": "^2.0.6"
+}
+}
